@@ -1,0 +1,311 @@
+/* ==========================================
+   REGISTER PAGE
+========================================== */
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.register-container {
+
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #2563eb,
+        #3b82f6
+    );
+
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.register-card {
+
+    width: 100%;
+    max-width: 420px;
+
+    background: #ffffff;
+
+    border-radius: 15px;
+
+    padding: 35px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.register-header {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+.register-logo {
+
+    width: 80px;
+    height: 80px;
+
+    margin: auto;
+    margin-bottom: 15px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    font-size: 30px;
+    font-weight: bold;
+
+}
+
+
+.register-header h1 {
+
+    color: #222;
+
+    margin-bottom: 8px;
+
+}
+
+
+.register-header p {
+
+    color: #666;
+
+    font-size: 14px;
+
+}
+
+
+
+/* =========================
+   FORM
+========================= */
+
+.form-group {
+
+    margin-bottom: 18px;
+
+}
+
+
+.form-group label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+}
+
+
+
+.input-group {
+
+    position: relative;
+
+}
+
+
+
+.input-group input {
+
+    width: 100%;
+
+    padding: 12px 45px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+}
+
+
+
+.input-group input:focus {
+
+    outline: none;
+
+    border-color: #2563eb;
+
+}
+
+
+
+/* =========================
+   ICONS
+========================= */
+
+.input-icon {
+
+    position: absolute;
+
+    left: 15px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #888;
+
+}
+
+
+
+.password-toggle {
+
+    position: absolute;
+
+    right: 15px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    border: none;
+
+    background: none;
+
+    cursor: pointer;
+
+    color: #666;
+
+}
+
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.register-button {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+.register-button:hover {
+
+    background: #1d4ed8;
+
+}
+
+
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.register-error {
+
+    color: red;
+
+    font-size: 14px;
+
+    text-align: center;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* =========================
+   LOGIN LINK
+========================= */
+
+.login-link {
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+}
+
+
+
+.login-link a {
+
+    margin-left: 5px;
+
+    color: #2563eb;
+
+    font-weight: bold;
+
+}
+
+
+
+.login-link a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:480px) {
+
+    .register-card {
+
+        padding: 25px;
+
+    }
+
+}

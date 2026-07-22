@@ -1,0 +1,17 @@
+# React
+client/node_modules/
+client/dist/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
